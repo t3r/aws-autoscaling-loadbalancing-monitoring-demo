@@ -18,7 +18,7 @@
     "jest": "^30",
     "ts-jest": "^29",
     "ts-node": "^10.9.2",
-    "typescript": "~7.0.2"
+    "typescript": "~7.1.2"
   },
   "dependencies": {
     "aws-cdk-lib": "2.279.0",
